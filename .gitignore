@@ -7,3 +7,6 @@
 
 # Apps Script server code — deployed by hand to script.google.com
 _scripts/
+
+# Printer-spreads booklet PDF — kept local, not published
+edu-booklet/print/ICS-Education-Grads-Booklet-printer-spreads-cropmarks-CMYK.pdf
